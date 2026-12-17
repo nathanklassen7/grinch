@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is the grinch real?</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+background:#000 url(grinch.jpg) center/cover no-repeat;color:#fff;font-family:sans-serif;text-align:center;text-shadow:0 2px 8px #000}
+h1{font-size:3rem;margin:0}
+button{font-size:1.25rem;padding:12px 24px;border:0;border-radius:8px;cursor:pointer}
+#a{font-size:2rem;font-weight:bold}
+#c{color:#2ecc40;text-shadow:none}
+</style></head><body>
+<h1>Is the grinch real?</h1>
+<button id="b">Check if the grinch is real</button>
+<div id="r" hidden>
+<div id="a">The grinch is real</div><br>
+<button id="o">Oh fuck<span id="c"></span></button>
+</div>
+<script>
+b.onclick=()=>r.hidden=false;
+o.onclick=()=>c.textContent=" ✅";
+</script></body></html>
